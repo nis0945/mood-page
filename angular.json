@@ -48,9 +48,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ]
+            "styles": ["src/styles.css"]
           },
           "configurations": {
             "production": {
@@ -80,10 +78,12 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "moodpage:build:production"
+              "buildTarget": "moodpage:build:production",
+              "port": 2334
             },
             "development": {
-              "buildTarget": "moodpage:build:development"
+              "buildTarget": "moodpage:build:development",
+              "port": 2334
             }
           },
           "defaultConfiguration": "development"
